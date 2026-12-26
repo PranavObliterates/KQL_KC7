@@ -179,7 +179,7 @@ Why does this matter for detection? Because each stage is an opportunity to catc
 
 For example, if you catch an attacker at Command & Control, you can investigate how they got there. What did they exploit? How was the payload delivered? Each answer becomes a new detection you can write.
 
-Read the original whitepaper!
+[Read the original whitepaper!](https://www.lockheedmartin.com/content/dam/lockheed-martin/rms/documents/cyber/LM-White-Paper-Intel-Driven-Defense.pdf)]
 
 What advantage do defenders gain from understanding the stages of an attack?
 
