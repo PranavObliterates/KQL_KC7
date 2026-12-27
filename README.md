@@ -26,14 +26,14 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 # 📁 Repository Structure
 
-## 1️⃣ A Rap Steak - A Tough Musical Affair
+## 1️⃣ [A Rap Steak - A Tough Musical Affair](./A%20Rap%20Steak%20-%20A%20Tough%20Musical%20Affair/)
 
 - `Section 1 - Thicker than a snicker 🍑.md`
 - `Section 2 - Sneak Dissin 🕵️‍♀️ 🎧.md`
 
 ---
 
-## 2️⃣ AzureCrest - The full version
+## 2️⃣ [AzureCrest - The full version](./AzureCrest%20-%20The%20full%20version/)
 
 - `Section 1 - KQL 101.md`
 - `Section 2 - Quarantine Quandary.md`
@@ -43,7 +43,7 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 3️⃣ Castle & Sand - A Beachy Case of Ransomware
+## 3️⃣ [Castle & Sand - A Beachy Case of Ransomware](./Castle%20%26%20Sand%20-%20A%20Beachy%20Case%20of%20Ransomware/)
 
 - `Section 1 - KQL 101 🧰.md`
 - `Section 2 - Shark Attack! 🦈.md`
@@ -54,7 +54,7 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 4️⃣ Cowboy Couture - A Steampunk Space Adventure
+## 4️⃣ [Cowboy Couture - A Steampunk Space Adventure](./Cowboy%20Couture%20-%20A%20Steampunk%20Space%20Adventure/)
 
 - `Section 1 - What's a Query 🤔.md`
 - `Section 2 - All about the dataz 👩‍💻.md`
@@ -63,14 +63,14 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 5️⃣ Critical Compromise In Chicago - ICS
+## 5️⃣ [Critical Compromise In Chicago - ICS](./Critical%20Compromise%20In%20Chicago%20-%20ICS/)
 
 - `Section 1 - SCADA NADA.md`
 - `Section 2 - Phish and Chips.md`
 
 ---
 
-## 6️⃣ Dai Wok Foods - A Challenging Culinary Mystery
+## 6️⃣ [Dai Wok Foods - A Challenging Culinary Mystery](./Dai%20Wok%20Foods%20-%20A%20Challenging%20Culinary%20Mystery/)
 
 - `Section 1 - KQL 101 🐣.md`
 - `Section 2 - Tummy Trouble, make it Double 🤢.md`
@@ -88,27 +88,27 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 8️⃣ Empire Health
+## 8️⃣ [Empire Health](./Empire%20Health/)
 
 - `Section 1 - Empire Health Introduction.md`
 - `Section 2 - More Intel.md`
 
 ---
 
-## 9️⃣ French Socksess Story
+## 9️⃣ [French Socksess Story](./French%20Socksess%20Story/)
 
 - `Section 1 - Sock Savior.md`
 
 ---
 
-## 🔟 Galaxy Neursa
+## 🔟 [Galaxy Neursa](./Galaxy%20Neura/)
 
 - `Section 1 - Beware the cephalopods 🐙.md`
 - `Section 2 - The call is coming from inside the house 📞.md`
 
 ---
 
-## 1️⃣1️⃣ Krusty Krab - A Intro to Pivoting and Analysis
+## 1️⃣1️⃣ [Krusty Krab - A Intro to Pivoting and Analysis](./Krusty%20Krab%20-%20A%20Intro%20to%20Pivoting%20and%20Analysis/)
 
 - `Section 1 - KQL 101 🐣.md`
 - `Section 2 - Just Keep Swimming 🐟.md`
@@ -118,7 +118,7 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 1️⃣2️⃣ Scholomance - Secrets and Lateral Movement
+## 1️⃣2️⃣ [Scholomance - Secrets and Lateral Movement](./Scholomance%20-%20Secrets%20and%20Lateral%20Movement/)
 
 - `Section 0 - KQL 101! 🧙.md`
 - `Section 1 - They call me CRIMSON 🐁.md`
@@ -126,14 +126,14 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 1️⃣3️⃣ Sunlands - A Tough Space Investigation
+## 1️⃣3️⃣ [Sunlands - A Tough Space Investigation](./Sunlands%20-%20A%20Tough%20Space%20Investigation/)
 
 - `SUPERMASSIVE BLACKHOLE 🪐.md`
 - `YEETED INTO SPACE 😱👾.md`
 
 ---
 
-## 1️⃣4️⃣ World Domination Nation
+## 1️⃣4️⃣ [World Domination Nation](./World%20Domination%20Nation/)
 
 - `Section 3 - GETTING SMARTER 🧠.md`
 
