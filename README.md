@@ -10,8 +10,8 @@ This repository focuses on practical querying—working through real-world inves
 
 | Metric | Count |
 |:--------|------:|
-| 📁 Scenarios | **13** |
-| 📄 Sections Completed | **37** |
+| 📁 Scenarios | **14** |
+| 📄 Sections Completed | **41** |
 | 🔍 KQL Queries | **250+** |
 | 📚 Documentation | **Markdown** |
 | 🚀 Status | **🟢 Active Development** |
