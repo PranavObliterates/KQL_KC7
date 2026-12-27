@@ -79,7 +79,7 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 7️⃣ Detections 101
+## 7️⃣ [Detections 101](./Detections%20101/)
 
 - `Section 1 - The What and Why.md`
 - `Section 2 - Types of detections.md`
