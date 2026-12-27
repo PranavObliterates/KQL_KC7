@@ -79,27 +79,36 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 7️⃣ Empire Health
+## 7️⃣ Detections 101
+
+- `Section 1 - The What and Why.md`
+- `Section 2 - Types of detections.md`
+- `Section 3 - Classification & Logic.md`
+- `Section 4 - Pitfalls.md`
+
+---
+
+## 8️⃣ Empire Health
 
 - `Section 1 - Empire Health Introduction.md`
 - `Section 2 - More Intel.md`
 
 ---
 
-## 8️⃣ French Socksess Story
+## 9️⃣ French Socksess Story
 
 - `Section 1 - Sock Savior.md`
 
 ---
 
-## 9️⃣ Galaxy Neursa
+## 🔟 Galaxy Neursa
 
 - `Section 1 - Beware the cephalopods 🐙.md`
 - `Section 2 - The call is coming from inside the house 📞.md`
 
 ---
 
-## 🔟 Krusty Krab - A Intro to Pivoting and Analysis
+## 1️⃣1️⃣ Krusty Krab - A Intro to Pivoting and Analysis
 
 - `Section 1 - KQL 101 🐣.md`
 - `Section 2 - Just Keep Swimming 🐟.md`
@@ -109,7 +118,7 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 1️⃣1️⃣ Scholomance - Secrets and Lateral Movement
+## 1️⃣2️⃣ Scholomance - Secrets and Lateral Movement
 
 - `Section 0 - KQL 101! 🧙.md`
 - `Section 1 - They call me CRIMSON 🐁.md`
@@ -117,14 +126,14 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 1️⃣2️⃣ Sunlands - A Tough Space Investigation
+## 1️⃣3️⃣ Sunlands - A Tough Space Investigation
 
 - `SUPERMASSIVE BLACKHOLE 🪐.md`
 - `YEETED INTO SPACE 😱👾.md`
 
 ---
 
-## 1️⃣3️⃣ World Domination Nation
+## 1️⃣4️⃣ World Domination Nation
 
 - `Section 3 - GETTING SMARTER 🧠.md`
 
