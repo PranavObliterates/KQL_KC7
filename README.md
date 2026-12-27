@@ -101,7 +101,7 @@ This repository is a **work in progress** and is updated regularly with new KC7 
 
 ---
 
-## 🔟 [Galaxy Neursa](./Galaxy%20Neura/)
+## 🔟 [Galaxy Neura](./Galaxy%20Neura/)
 
 - `Section 1 - Beware the cephalopods 🐙.md`
 - `Section 2 - The call is coming from inside the house 📞.md`
